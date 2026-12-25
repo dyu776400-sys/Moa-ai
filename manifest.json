@@ -1,0 +1,19 @@
+{
+  "name": "모아 (MOA) — 나만의 AI 에이전트",
+  "short_name": "모아 (MOA)",
+  "description": "일정·메모·코드·음성·대화를 하나로 모아 챙기는 개인 AI 비서",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "./moa-icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
